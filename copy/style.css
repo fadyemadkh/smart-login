@@ -1,0 +1,47 @@
+
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial; }
+    body {
+      background:#0e1a2b;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+      color:white;
+      
+    }
+    .card {
+      width:100%; max-width:360px;
+      background:rgba(255,255,255,0.05);
+      padding:20px;
+      border-radius:12px;
+    }
+
+    h2 { margin-bottom:10px; }
+    label { font-size:13px; display:block; margin:6px 0 2px;
+    color: white; }
+    input {
+      width:100%; padding:10px; border-radius:8px;
+      border:1px solid rgba(255,255,255,0.1);
+      background:rgba(255,255,255,0.08);
+      color:white;
+    }
+    button {
+      width:100%; padding:10px; margin-top:12px;
+      background:#4f46e5; color:white;
+      border:0; border-radius:8px; cursor:pointer;
+    }
+
+    .toggle {
+      margin-top:10px; font-size:13px; text-align:center;
+    }
+    .toggle button {
+      width:auto; background:transparent; border:0; color:#a5b4fc;
+    }
+
+    .msg { padding:8px; font-size:13px; border-radius:6px; margin-top:10px; }
+    .error { background:rgba(255,60,60,0.2); }
+    .ok { background:rgba(80,200,150,0.2); }
+ #toggleText{
+  color: white;
+ }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #222;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .box {
+      background: #333;
+      padding: 30px 50px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 25px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1 id="welcomeText">Welcome</h1>
+  </div>
+
+  <script>
+    const name = localStorage.getItem("username");
+    document.getElementById("welcomeText").textContent = `Welcome ${name}`;
+  </script>
+</body>
+</html>
